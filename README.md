@@ -79,5 +79,5 @@ npm run preview  # Menjalankan preview build produksi
 
 ## Identitas Karya
 
-- Kreator atau tim: `[Nama Kreator/Tim]`
-- Lomba: `[Nama Lomba]`
+- Kreator atau tim: `Swd-Dev`
+- Lomba: `Web Design`
